@@ -1,0 +1,19 @@
+# Security 
+.env
+.DS_Store
+
+# Node.js (Frontend & Backend)
+node_modules/
+dist/
+coverage/
+.npm/
+
+# Python (AI Service)
+__pycache__/
+*.py[cod]
+venv/
+.pytest_cache/
+
+# Database (Optional: Keep this if you want others to have your mock data immediately, 
+# but usually  generate it. For this demo, let's IGNORE it to be clean.)
+backend/database/*.db
